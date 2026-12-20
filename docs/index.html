@@ -247,7 +247,7 @@ function card(k, open) {
   const [n, lat, cl, sz, food, hab, facts] = A[k];
   const ws = where[k] || [];
   const ph = (window.PHOTOS || {})[k];
-  const img = ph && /^https:\/\/upload\.wikimedia\.org\//.test(ph.u) ? `<div class="ph"><img src="${esc(ph.u)}" alt="${esc(n)}" loading="lazy" onerror="this.parentNode.remove()"><a href="${esc(ph.p)}" target="_blank" rel="noopener">Фото: ${esc(ph.a)} · ${esc(ph.l)}</a></div>` : "";
+  const img = ph && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(ph.u) ? `<div class="ph"><img src="${esc(ph.u.split("?")[0])}" alt="${esc(n)}" loading="lazy" onerror="this.parentNode.remove()"><a href="${esc(ph.p)}" target="_blank" rel="noopener">Фото: ${esc(ph.a)} · ${esc(ph.l)}</a></div>` : "";
   return `<article class="card" data-k="${k}">${img}
     <h3><span>${esc(n)}</span><span class="cls" style="background:${CLS[cl][1]}">${CLS1[cl]}</span></h3>
     <div class="lat">${esc(lat)}</div>
