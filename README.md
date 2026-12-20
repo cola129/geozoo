@@ -9,8 +9,8 @@ An interactive 3D globe of the world's animals: spin it, tap a country and see w
 - Filters by class and search inside a country; «Random animal» and «Random country» buttons.
 - Direct links: `#422` opens a country by its ISO number (Lebanon), `#a-panda` opens an animal.
 - Each country shows the best-known animals of its region plus local species — not its complete fauna.
-- The site is a plain static page served via GitHub Pages from the root of the `main` branch. No build step.
-- Animals: `animals.js`. Countries and their animals: `countries.js`. Map: `countries-110m.json` (Natural Earth via world-atlas). Libraries in `lib/` (d3-geo, d3-array, topojson-client).
+- The site is a plain static page in the `docs/` folder and is served via GitHub Pages. No build step.
+- Animals: `docs/animals.js`. Countries and their animals: `docs/countries.js`. Map: `docs/countries-110m.json` (Natural Earth via world-atlas). Libraries in `docs/lib/` (d3-geo, d3-array, topojson-client).
 
 # GeoZoo
 
@@ -23,5 +23,5 @@ An interactive 3D globe of the world's animals: spin it, tap a country and see w
 - Фильтры по классам и поиск внутри страны; кнопки «Случайный зверь» и «Случайная страна».
 - Прямые ссылки: `#422` открывает страну по ISO-номеру (Ливан), `#a-panda` — животное.
 - По каждой стране показаны самые известные звери её региона и местные виды — это не полный перечень фауны.
-- Сайт — обычная статичная страница, раздаётся через GitHub Pages из корня ветки `main`. Сборка не нужна.
-- Животные: `animals.js`. Страны и их звери: `countries.js`. Карта: `countries-110m.json` (Natural Earth через world-atlas). Библиотеки в `lib/` (d3-geo, d3-array, topojson-client).
+- Сайт — обычная статичная страница, лежит в папке `docs/` и раздаётся через GitHub Pages. Сборка не нужна.
+- Животные: `docs/animals.js`. Страны и их звери: `docs/countries.js`. Карта: `docs/countries-110m.json` (Natural Earth через world-atlas). Библиотеки в `docs/lib/` (d3-geo, d3-array, topojson-client).
