@@ -1,0 +1,31 @@
+name: Фото животных
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["docs/animals.js", "tools/photos.py", ".github/workflows/photos.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Подобрать фото
+        run: python tools/photos.py
+      - name: Сохранить
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/photos.js
+          if git diff --cached --quiet; then echo "Нет изменений"; exit 0; fi
+          git commit -m "Фото животных"
+          git pull --rebase origin main
+          git push
