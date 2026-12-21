@@ -42,6 +42,12 @@ window.BPHOTOS = {
 "l": "CC BY-SA 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
 },
+"Birman": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/5_month_old_Chocolate_Point_Birman_kitten.jpg/500px-5_month_old_Chocolate_Point_Birman_kitten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "RickyRatchet",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:5_month_old_Chocolate_Point_Birman_kitten.jpg"
+},
 "Bombay cat": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Bombay_femelle.JPG/500px-Bombay_femelle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Pititebilette",
@@ -222,6 +228,12 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Fatale_de_la_l%C3%A9gende_d%27ali.jpg"
 },
+"Oriental Longhair": {
+"u": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Baccarat_%28OLH_b24%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+"a": "Vanesakrechov",
+"l": "Public domain",
+"p": "https://commons.wikimedia.org/wiki/File:Baccarat_(OLH_b24).JPG"
+},
 "Persian cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/8/81/Persialainen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "The original uploader was Lajoma at Finnish Wikipedia.",
@@ -269,6 +281,12 @@ window.BPHOTOS = {
 "a": "Heikki Siltala",
 "l": "CC BY 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
+},
+"Selkirk Rex": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/500px-Cat03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Fir0002",
+"l": "GFDL 1.2",
+"p": "https://commons.wikimedia.org/wiki/File:Cat03.jpg"
 },
 "Siamese cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -432,11 +450,23 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:CyprusShorthair.jpg"
 },
+"Affenpinscher": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2013_Westminster_Kennel_Club_Dog_Show-_Affenpinscher_Joey_aka_GCH_Banana_Joe_V_Tani_Kazari_%288471258772%29.jpg/500px-2013_Westminster_Kennel_Club_Dog_Show-_Affenpinscher_Joey_aka_GCH_Banana_Joe_V_Tani_Kazari_%288471258772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Kristy May for Pets Advisor www.petful.com - Uploaded at Petful",
+"l": "CC BY 2.0",
+"p": "https://commons.wikimedia.org/wiki/File:2013_Westminster_Kennel_Club_Dog_Show-_Affenpinscher_Joey_aka_GCH_Banana_Joe_V_Tani_Kazari_(8471258772).jpg"
+},
 "Afghan Hound": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Afghan_dog_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "Weaveravel",
 "l": "CC BY-SA 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Afghan_dog_-_cropped.jpg"
+},
+"Airedale Terrier": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/01_Puppy_Airedale_Terrier.jpg/500px-01_Puppy_Airedale_Terrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Marilyn Peddle",
+"l": "CC BY 2.0",
+"p": "https://commons.wikimedia.org/wiki/File:01_Puppy_Airedale_Terrier.jpg"
 },
 "Akita (dog)": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/a/af/Akita_Collage.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -563,6 +593,12 @@ window.BPHOTOS = {
 "a": "автор не указан",
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+},
+"Border Terrier": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Border-terrier-bitch.jpg/500px-Border-terrier-bitch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Charles J Sharp",
+"l": "CC BY 2.5",
+"p": "https://commons.wikimedia.org/wiki/File:Border-terrier-bitch.jpg"
 },
 "Borzoi": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg/500px-Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -713,6 +749,12 @@ window.BPHOTOS = {
 "a": "en:User:Sannse",
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Dandie_Dinmont_Terrier_600.jpg"
+},
+"Doberman": {
+"u": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Doberman_Pinscher_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+"a": "Heinrich Sperling (1844–1924)",
+"l": "Public domain",
+"p": "https://commons.wikimedia.org/wiki/File:Doberman_Pinscher_Portrait.jpg"
 },
 "Dogo Argentino": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentine_Dogo_%28535032632%29_%28cropped%29.jpg/500px-Argentine_Dogo_%28535032632%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -996,6 +1038,12 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Maltese_600.jpg"
 },
+"Manchester Terrier": {
+"u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Eliza_Soane%27s_Manchester_Terrier.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+"a": "John Jackson",
+"l": "Public domain",
+"p": "https://commons.wikimedia.org/wiki/File:Eliza_Soane%27s_Manchester_Terrier.png"
+},
 "Miniature Pinscher": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Miniature_pinscher.jpg/500px-Miniature_pinscher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Sebastian Wallin. Sebastian Wallin. Sebwal",
@@ -1043,6 +1091,12 @@ window.BPHOTOS = {
 "a": "H. Gisin",
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Norwichterrier.jpg"
+},
+"Nova Scotia Duck Tolling Retriever": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Duck_Toller.jpg/500px-Duck_Toller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Cal119 at English Wikipedia",
+"l": "Public domain",
+"p": "https://commons.wikimedia.org/wiki/File:Duck_Toller.jpg"
 },
 "Old English Sheepdog": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Old_English_Sheepdog_%28side%29.jpg/500px-Old_English_Sheepdog_%28side%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
