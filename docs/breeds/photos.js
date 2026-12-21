@@ -282,12 +282,6 @@ window.BPHOTOS = {
 "l": "CC BY 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
 },
-"Selkirk Rex": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/500px-Cat03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Fir0002",
-"l": "GFDL 1.2",
-"p": "https://commons.wikimedia.org/wiki/File:Cat03.jpg"
-},
 "Siamese cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "Meekahoo",
