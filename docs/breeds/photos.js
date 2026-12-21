@@ -60,6 +60,12 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
 },
+"British Longhair": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg/500px-Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Siarhei Besarab",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg"
+},
 "Burmese cat": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG/500px-British_burmese_-_Andel_Alois_at_Cat_show.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Heikkisiltala",
@@ -276,12 +282,6 @@ window.BPHOTOS = {
 "l": "CC BY 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
 },
-"Selkirk Rex": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/500px-Cat03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Fir0002",
-"l": "GFDL 1.2",
-"p": "https://commons.wikimedia.org/wiki/File:Cat03.jpg"
-},
 "Siamese cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "Meekahoo",
@@ -413,12 +413,6 @@ window.BPHOTOS = {
 "a": "Matt Buck from London, United Kingdom",
 "l": "CC BY-SA 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:IMGP1134_(51750850378).jpg"
-},
-"Bambino cat": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg/500px-Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "TAnthony",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Highlander_cat_(2010)_Hugo_by_TAnthony.jpg"
 },
 "Chantilly-Tiffany": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chantilly-cat-fancy-1995_%28cropped%29.jpg/500px-Chantilly-cat-fancy-1995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1470,6 +1464,12 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Coton_de_Tular_1.jpg"
 },
+"Belgian Tervuren": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Belgian_Tervuren_bitch_600.jpg/500px-Belgian_Tervuren_bitch_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Sannse at en.wikipedia",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_bitch_600.jpg"
+},
 "Bolognese dog": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Male_adult_bolognese_dog_%28cropped%29.jpg/500px-Male_adult_bolognese_dog_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Mrtibbs1999",
@@ -1524,16 +1524,16 @@ window.BPHOTOS = {
 "l": "CC BY 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Boerboelmusta3.jpg"
 },
-"British Longhair": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg/500px-Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Siarhei Besarab",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg"
+"Selkirk Rex": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG/500px-Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Heikki Siltala",
+"l": "CC BY 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG"
 },
-"Belgian Tervuren": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Belgian_Tervuren_bitch_600.jpg/500px-Belgian_Tervuren_bitch_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Sannse at en.wikipedia",
-"l": "CC BY-SA 3.0",
-"p": "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_bitch_600.jpg"
+"Bambino cat": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg/500px-Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Didier Descouens",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg"
 }
 };
