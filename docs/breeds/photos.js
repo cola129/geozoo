@@ -54,17 +54,11 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Bombay_femelle.JPG"
 },
-"British Shorthair": {
+"British Longhair": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mystica_from_British_Empire_Cattery.jpg/500px-Mystica_from_British_Empire_Cattery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "BritishEmpire",
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
-},
-"British Longhair": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg/500px-Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Siarhei Besarab",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg"
 },
 "Burmese cat": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG/500px-British_burmese_-_Andel_Alois_at_Cat_show.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -419,12 +413,6 @@ window.BPHOTOS = {
 "a": "Matt Buck from London, United Kingdom",
 "l": "CC BY-SA 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:IMGP1134_(51750850378).jpg"
-},
-"Bambino cat": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg/500px-Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Didier Descouens",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg"
 },
 "Chantilly-Tiffany": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chantilly-cat-fancy-1995_%28cropped%29.jpg/500px-Chantilly-cat-fancy-1995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1446,6 +1434,12 @@ window.BPHOTOS = {
 "l": "CC BY 2.5",
 "p": "https://commons.wikimedia.org/wiki/File:Russo_European_Laika_2.jpg"
 },
+"Russian Hound": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Russianhoundgonzajarus1.jpg/500px-Russianhoundgonzajarus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Canarian",
+"l": "CC BY 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Russianhoundgonzajarus1.jpg"
+},
 "Kangal Shepherd Dog": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kangal_front_on.jpg/500px-Kangal_front_on.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Kangalshepherddog",
@@ -1536,10 +1530,10 @@ window.BPHOTOS = {
 "l": "CC BY 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Boerboelmusta3.jpg"
 },
-"Russian Hound": {
-"u": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Russian_Hound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-"a": "Canarian",
-"l": "CC BY-SA 3.0",
-"p": "https://commons.wikimedia.org/wiki/File:Russian_Hound.jpg"
+"British Shorthair": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/British_shorthair_cat_in_pure_white.jpg/500px-British_shorthair_cat_in_pure_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Yerosius",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:British_shorthair_cat_in_pure_white.jpg"
 }
 };
