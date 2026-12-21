@@ -282,6 +282,12 @@ window.BPHOTOS = {
 "l": "CC BY 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
 },
+"Selkirk Rex": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG/500px-Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Heikki Siltala",
+"l": "CC BY 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG"
+},
 "Siamese cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "Meekahoo",
@@ -413,6 +419,12 @@ window.BPHOTOS = {
 "a": "Matt Buck from London, United Kingdom",
 "l": "CC BY-SA 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:IMGP1134_(51750850378).jpg"
+},
+"Bambino cat": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg/500px-Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Didier Descouens",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg"
 },
 "Chantilly-Tiffany": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chantilly-cat-fancy-1995_%28cropped%29.jpg/500px-Chantilly-cat-fancy-1995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1524,16 +1536,10 @@ window.BPHOTOS = {
 "l": "CC BY 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Boerboelmusta3.jpg"
 },
-"Selkirk Rex": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG/500px-Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Heikki Siltala",
-"l": "CC BY 3.0",
-"p": "https://commons.wikimedia.org/wiki/File:Selkirk_rex_longhair_FINTICAt_cat_show_Helsinki_2013-11-26.JPG"
-},
-"Bambino cat": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg/500px-Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Didier Descouens",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_in_trono_e_santi_-_Cima_da_Conegliano_Cat.36.jpg"
+"Russian Hound": {
+"u": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Russian_Hound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+"a": "Canarian",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Russian_Hound.jpg"
 }
 };
