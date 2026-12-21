@@ -34,7 +34,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
 <header>
   <h1>🐾 Породы кошек и собак <a href="../">← GeoZoo</a></h1>
   <div class="tabs"><button class="tab on" data-k="cats">🐱 Кошки</button><button class="tab" data-k="dogs">🐶 Собаки</button></div>
-  <input id="q" placeholder="Поиск: порода или страна…" autocomplete="off">
+  <input id="q" placeholder="Search: breed or country…" autocomplete="off">
   <div class="cnt" id="cnt"></div>
 </header>
 <main id="list"></main>
@@ -48,7 +48,8 @@ const P = window.BPHOTOS || {};
 const AKC = {"French Bulldog":1,"Labrador Retriever":2,"Golden Retriever":3,"German Shepherd":4,"Poodle":5,"Dachshund":6,"Beagle":7,"Rottweiler":8,"Bulldog":9,"German Shorthaired Pointer":10};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let kind = "cats";
-const sorted = a => [...a].sort((x, y) => x[1].localeCompare(y[1], "ru"));
+const en = t => t == "Norwegian Forest cat" ? "Norwegian Forest Cat" : t.replace(/ \((dog|cat|dog breed)\)$/, "").replace(/ (dog|cat)$/, "").replace(/^(\w)/, c => c.toUpperCase());
+const sorted = a => [...a].sort((x, y) => en(x[0]).localeCompare(en(y[0]), "en"));
 const DATA = {cats: sorted(window.CATS), dogs: sorted(window.DOGS)};
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
@@ -58,7 +59,7 @@ function render() {
     const p = P[t];
     const pop = AKC[t] ? `<div class="pop">🏆 №${AKC[t]} по популярности в США (AKC, 2024)</div>` : "";
     return `<div class="c"><div class="ph" ${p ? `style="background-image:url('${esc(p.u)}')"` : ""}>${p ? "" : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
-      <div class="b"><div class="n">${esc(n)}</div><div class="o">📍 ${esc(o)}</div>${pop}<div class="f">💡 ${esc(f)}</div>
+      <div class="b"><div class="n">${esc(en(t))}</div><div class="o">📍 ${esc(o)}</div>${pop}<div class="f">💡 ${esc(f)}</div>
       ${p ? `<div class="cr">Фото: ${esc(p.a)} · <a href="${esc(p.p)}" target="_blank" rel="noopener">${esc(p.l)}</a></div>` : ""}</div></div>`;
   }).join("");
 }
