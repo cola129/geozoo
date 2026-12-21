@@ -2,7 +2,7 @@
 """Фото пород кошек и собак из Википедии/Викисклада (только свободные лицензии) -> docs/breeds/photos.js"""
 import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from photos import page_image, commons, ROOT
+from photos import page_image, commons, api, ROOT
 
 def main():
     out_path = os.path.join(ROOT, "docs", "breeds", "photos.js")
@@ -19,6 +19,14 @@ def main():
         ph = None
         name = page_image(t)
         if name and not name.lower().endswith((".svg", ".gif")): ph = commons(name)
+        if not ph:  # запасной вариант: другие картинки статьи
+            d = api("en.wikipedia.org", action="query", prop="images", imlimit=40, redirects=1, titles=t)
+            for pg in d.get("query", {}).get("pages", []):
+                for im in pg.get("images", []):
+                    fn = im["title"].split(":", 1)[1]
+                    if fn.lower().endswith((".jpg", ".jpeg", ".png")) and not re.search(r"logo|map|flag|icon|commons", fn, re.I):
+                        ph = commons(fn)
+                        if ph: break
         if ph: out[t] = ph
         else: miss.append(t)
         time.sleep(0.2)
