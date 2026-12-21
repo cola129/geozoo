@@ -414,12 +414,6 @@ window.BPHOTOS = {
 "l": "CC BY-SA 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:IMGP1134_(51750850378).jpg"
 },
-"Bambino cat": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg/500px-Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "TAnthony",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Highlander_cat_(2010)_Hugo_by_TAnthony.jpg"
-},
 "Chantilly-Tiffany": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chantilly-cat-fancy-1995_%28cropped%29.jpg/500px-Chantilly-cat-fancy-1995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Helgren, Anne.",
