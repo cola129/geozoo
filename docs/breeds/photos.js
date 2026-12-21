@@ -60,12 +60,6 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
 },
-"British Longhair": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mystica_from_British_Empire_Cattery.jpg/500px-Mystica_from_British_Empire_Cattery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "BritishEmpire",
-"l": "CC BY-SA 3.0",
-"p": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
-},
 "Burmese cat": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG/500px-British_burmese_-_Andel_Alois_at_Cat_show.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Heikkisiltala",
@@ -282,6 +276,12 @@ window.BPHOTOS = {
 "l": "CC BY 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"
 },
+"Selkirk Rex": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/500px-Cat03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Fir0002",
+"l": "GFDL 1.2",
+"p": "https://commons.wikimedia.org/wiki/File:Cat03.jpg"
+},
 "Siamese cat": {
 "u": "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "a": "Meekahoo",
@@ -413,6 +413,12 @@ window.BPHOTOS = {
 "a": "Matt Buck from London, United Kingdom",
 "l": "CC BY-SA 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:IMGP1134_(51750850378).jpg"
+},
+"Bambino cat": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg/500px-Highlander_cat_%282010%29_Hugo_by_TAnthony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "TAnthony",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Highlander_cat_(2010)_Hugo_by_TAnthony.jpg"
 },
 "Chantilly-Tiffany": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chantilly-cat-fancy-1995_%28cropped%29.jpg/500px-Chantilly-cat-fancy-1995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1464,12 +1470,6 @@ window.BPHOTOS = {
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Coton_de_Tular_1.jpg"
 },
-"Belgian Tervuren": {
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/04_-_Belgian_shepherd_dog_varieties_-_Groenendael%2CTervuren%2C_Malinois%2C_Laekenois.jpg/500px-04_-_Belgian_shepherd_dog_varieties_-_Groenendael%2CTervuren%2C_Malinois%2C_Laekenois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"a": "Various, see description. Compiled by User:Adventurous36",
-"l": "CC BY-SA 4.0",
-"p": "https://commons.wikimedia.org/wiki/File:04_-_Belgian_shepherd_dog_varieties_-_Groenendael,Tervuren,_Malinois,_Laekenois.jpg"
-},
 "Bolognese dog": {
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Male_adult_bolognese_dog_%28cropped%29.jpg/500px-Male_adult_bolognese_dog_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "a": "Mrtibbs1999",
@@ -1523,5 +1523,17 @@ window.BPHOTOS = {
 "a": "Canarian",
 "l": "CC BY 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Boerboelmusta3.jpg"
+},
+"British Longhair": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg/500px-Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Siarhei Besarab",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Tamara_Besarab_from_Navahrudak_with_her_gray_British_Shorthair_cat_2019.jpg"
+},
+"Belgian Tervuren": {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Belgian_Tervuren_bitch_600.jpg/500px-Belgian_Tervuren_bitch_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"a": "Sannse at en.wikipedia",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_bitch_600.jpg"
 }
 };
