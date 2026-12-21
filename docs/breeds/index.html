@@ -36,14 +36,15 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
 <header>
   <h1>🐾 Породы кошек и собак <a href="../">← GeoZoo</a></h1>
   <div class="tabs"><button class="tab on" data-k="cats">🐱 Кошки</button><button class="tab" data-k="dogs">🐶 Собаки</button></div>
-  <input id="q" placeholder="Search: breed or country…" autocomplete="off">
+  <input id="q" placeholder="Поиск породы…" autocomplete="off">
   <div class="cnt" id="cnt"></div>
 </header>
 <main id="list"></main>
-<footer>Фото — Викисклад (Wikimedia Commons), свободные лицензии; автор и лицензия под каждым фото. Популярность — официальный рейтинг регистраций Американского кеннел-клуба (AKC) за 2024 год.</footer>
+<footer>Фото — Викисклад (Wikimedia Commons), свободные лицензии; автор и лицензия под каждым фото. «Чаще заводят» — примерная оценка по клубам, выставкам и регистрациям, точной мировой статистики не существует. №N в США — официальный рейтинг регистраций Американского кеннел-клуба (AKC) за 2024 год.</footer>
 <script src="cats.js"></script>
 <script src="dogs.js"></script>
 <script src="photos.js"></script>
+<script src="pop.js"></script>
 <script>
 const P = window.BPHOTOS || {};
 // рейтинг AKC 2024 (только топ-10, официальные данные)
@@ -55,13 +56,13 @@ const sorted = a => [...a].sort((x, y) => en(x[0]).localeCompare(en(y[0]), "en")
 const DATA = {cats: sorted(window.CATS), dogs: sorted(window.DOGS)};
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
-  const items = DATA[kind].filter(r => !q || (r[1] + " " + r[2] + " " + r[0]).toLowerCase().includes(q));
+  const items = DATA[kind].filter(r => !q || (r[1] + " " + r[0] + " " + en(r[0])).toLowerCase().includes(q));
   document.getElementById("cnt").textContent = `Показано ${items.length} из ${DATA[kind].length}`;
   document.getElementById("list").innerHTML = items.map(([t, n, o, f]) => {
     const p = P[t];
     const pop = AKC[t] ? `<div class="pop">🏆 №${AKC[t]} по популярности в США (AKC, 2024)</div>` : "";
     return `<div class="c"><div class="ph">${p ? `<img src="${esc(p.u)}" alt="${esc(en(t))}" loading="lazy">` : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
-      <div class="b"><div class="n">${esc(en(t))}</div><div class="o">📍 ${esc(o)}</div>${pop}<div class="f">💡 ${esc(f)}</div>
+      <div class="b"><div class="n">${esc(en(t))}</div><div class="o">🌍 Чаще заводят: ${esc((window.POP||{})[t]||"—")}</div>${pop}<div class="f">💡 ${esc(f)}</div>
       ${p ? `<div class="cr">Фото: ${esc(p.a)} · <a href="${esc(p.p)}" target="_blank" rel="noopener">${esc(p.l)}</a></div>` : ""}</div></div>`;
   }).join("");
 }
