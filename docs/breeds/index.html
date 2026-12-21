@@ -56,6 +56,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
 <script src="pop.js"></script>
 <script>
 const P = window.BPHOTOS || {};
+const sz = (u, w) => u.replace(/\/(\d+)px-/, "/" + w + "px-");
 // рейтинг AKC 2024 (только топ-10, официальные данные)
 const AKC = {"French Bulldog":1,"Labrador Retriever":2,"Golden Retriever":3,"German Shepherd":4,"Poodle":5,"Dachshund":6,"Beagle":7,"Rottweiler":8,"Bulldog":9,"German Shorthaired Pointer":10};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -70,7 +71,7 @@ function render() {
   document.getElementById("list").innerHTML = items.map(([t, n, o, f]) => {
     const p = P[t];
     const pop = AKC[t] ? `<div class="pop">🏆 №${AKC[t]} по популярности в США (AKC, 2024)</div>` : "";
-    return `<div class="c"><div class="ph" data-t="${esc(t)}">${p ? `<img class="bg" src="${esc(p.u)}" alt="" loading="lazy"><img src="${esc(p.u)}" alt="${esc(en(t))}" loading="lazy">` : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
+    return `<div class="c"><div class="ph" data-t="${esc(t)}">${p ? `<img class="bg" src="${esc(sz(p.u,250))}" alt="" loading="lazy"><img src="${esc(sz(p.u,500))}" alt="${esc(en(t))}" loading="lazy" onerror="this.onerror=null;this.src='${esc(p.u)}'">` : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
       <div class="b"><div class="n">${esc(en(t))}</div><div class="ru">${esc(n)}</div><div class="o">🌍 Чаще заводят: ${esc((window.POP||{})[t]||"—")}</div>${pop}<div class="f">💡 ${esc(f)}</div>
       ${p ? `<div class="cr">Фото: ${esc(p.a)} · <a href="${esc(p.p)}" target="_blank" rel="noopener">${esc(p.l)}</a></div>` : ""}</div></div>`;
   }).join("");
@@ -85,7 +86,7 @@ document.getElementById("list").onclick = e => {
   const ph = e.target.closest(".ph"); if (!ph) return;
   const t = ph.dataset.t, p = P[t]; if (!p) return;
   const r = DATA[kind].find(x => x[0] == t);
-  lb.querySelector("img").src = p.u.replace(/\/(\d+)px-/, "/1200px-");
+  lb.querySelector("img").src = sz(p.u, 960);
   lb.querySelector("img").onerror = function () { this.onerror = null; this.src = p.u; };
   lb.querySelector("div").innerHTML = `<b>${esc(en(t))}</b> · ${esc(r[1])}<small>Фото: ${esc(p.a)} · ${esc(p.l)}</small>`;
   lb.classList.add("on");
