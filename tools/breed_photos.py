@@ -32,11 +32,20 @@ def main():
         else: miss.append(t)
         time.sleep(0.2)
     # дубликаты и пропуски: ищем другое фото на Викискладе, в названии файла должно быть имя породы
+    # ручная подстановка: FILES="Порода=Файл.jpg;..."
+    for pair in os.environ.get("FILES", "").split(";"):
+        if "=" in pair:
+            t, fn = [x.strip() for x in pair.split("=", 1)]
+            ph = commons(fn)
+            if ph: out[t] = ph; print("вручную:", t, "->", fn)
+    fixed = {pair.split("=", 1)[0].strip() for pair in os.environ.get("FILES", "").split(";") if "=" in pair}
     redo = [t.strip() for t in os.environ.get("REDO", "").split(",") if t.strip()]
-    for t in redo: out.pop(t, None)
+    for t in redo:
+        if t not in fixed: out.pop(t, None)
     seen = {}
     for t in titles:
         if t in out: seen.setdefault(out[t]["p"], []).append(t)
+    for ts in seen.values(): ts.sort(key=lambda x: x not in fixed)
     dups = [ts[1:] for ts in seen.values() if len(ts) > 1]
     for t in [x for d in dups for x in d] + [t for t in titles if t not in out]:
         out.pop(t, None)
@@ -50,7 +59,10 @@ def main():
             for r in d.get("query", {}).get("search", []):
                 fn = r["title"].split(":", 1)[1]
                 if not fn.lower().endswith((".jpg", ".jpeg", ".png")): continue
-                if key not in re.sub(r"[^a-z]", "", fn.lower()): continue
+                low = re.sub(r"[^a-z]", "", fn.lower())
+                if key not in low or re.search(r"madonna|accademia|painting|stamp|cpa|santi", low): continue
+                if kind == "cat" and not re.search(r"cat|kitt|katz|chat|gato", low): continue
+                if "Shorthair" in base and "short" not in low: continue
                 ph = commons(fn)
                 if ph and ph["p"] not in used and ph["p"] != bad:
                     out[t] = ph; break

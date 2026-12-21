@@ -6,6 +6,9 @@ on:
       redo:
         description: "Породы для замены фото (через запятую)"
         default: ""
+      files:
+        description: "Ручные фото Порода=Файл;..."
+        default: ""
   push:
     branches: [main]
     paths: ["docs/breeds/cats.js", "docs/breeds/dogs.js", "tools/breed_photos.py", ".github/workflows/breeds.yml"]
@@ -26,6 +29,7 @@ jobs:
         run: python tools/breed_photos.py
         env:
           REDO: ${{ inputs.redo }}
+          FILES: ${{ inputs.files }}
       - name: Сохранить
         run: |
           git config user.name "github-actions[bot]"
