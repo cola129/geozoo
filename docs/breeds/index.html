@@ -31,6 +31,12 @@ main{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:
 .pop{font-size:13px;background:#fff1e6;color:#a84716;border-radius:8px;padding:4px 8px;align-self:flex-start}
 .cr{font-size:10.5px;color:var(--mut);margin-top:auto;padding-top:4px;word-break:break-word}
 .cr a{color:var(--mut)}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.9);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:80vh;border-radius:10px}
+#lb div{color:#fff;margin-top:12px;text-align:center;font-size:16px}
+#lb small{display:block;color:#bbb;font-size:12px;margin-top:4px}
+.ph{cursor:zoom-in}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
 </style>
 </head>
@@ -42,6 +48,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
   <div class="cnt" id="cnt"></div>
 </header>
 <main id="list"></main>
+<div id="lb"><img alt=""><div></div></div>
 <footer>Фото — Викисклад (Wikimedia Commons), свободные лицензии; автор и лицензия под каждым фото. «Чаще заводят» — примерная оценка по клубам, выставкам и регистрациям, точной мировой статистики не существует. №N в США — официальный рейтинг регистраций Американского кеннел-клуба (AKC) за 2024 год.</footer>
 <script src="cats.js"></script>
 <script src="dogs.js"></script>
@@ -63,7 +70,7 @@ function render() {
   document.getElementById("list").innerHTML = items.map(([t, n, o, f]) => {
     const p = P[t];
     const pop = AKC[t] ? `<div class="pop">🏆 №${AKC[t]} по популярности в США (AKC, 2024)</div>` : "";
-    return `<div class="c"><div class="ph">${p ? `<img class="bg" src="${esc(p.u)}" alt="" loading="lazy"><img src="${esc(p.u)}" alt="${esc(en(t))}" loading="lazy">` : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
+    return `<div class="c"><div class="ph" data-t="${esc(t)}">${p ? `<img class="bg" src="${esc(p.u)}" alt="" loading="lazy"><img src="${esc(p.u)}" alt="${esc(en(t))}" loading="lazy">` : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
       <div class="b"><div class="n">${esc(en(t))}</div><div class="ru">${esc(n)}</div><div class="o">🌍 Чаще заводят: ${esc((window.POP||{})[t]||"—")}</div>${pop}<div class="f">💡 ${esc(f)}</div>
       ${p ? `<div class="cr">Фото: ${esc(p.a)} · <a href="${esc(p.p)}" target="_blank" rel="noopener">${esc(p.l)}</a></div>` : ""}</div></div>`;
   }).join("");
@@ -73,6 +80,18 @@ document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
   kind = b.dataset.k; render(); scrollTo(0, 0);
 });
 document.getElementById("q").oninput = render;
+const lb = document.getElementById("lb");
+document.getElementById("list").onclick = e => {
+  const ph = e.target.closest(".ph"); if (!ph) return;
+  const t = ph.dataset.t, p = P[t]; if (!p) return;
+  const r = DATA[kind].find(x => x[0] == t);
+  lb.querySelector("img").src = p.u.replace(/\/(\d+)px-/, "/1200px-");
+  lb.querySelector("img").onerror = function () { this.onerror = null; this.src = p.u; };
+  lb.querySelector("div").innerHTML = `<b>${esc(en(t))}</b> · ${esc(r[1])}<small>Фото: ${esc(p.a)} · ${esc(p.l)}</small>`;
+  lb.classList.add("on");
+};
+lb.onclick = () => lb.classList.remove("on");
+document.addEventListener("keydown", e => { if (e.key == "Escape") lb.classList.remove("on"); });
 render();
 </script>
 </body>

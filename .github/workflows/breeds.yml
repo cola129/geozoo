@@ -2,6 +2,10 @@ name: Фото пород
 
 on:
   workflow_dispatch:
+    inputs:
+      redo:
+        description: "Породы для замены фото (через запятую)"
+        default: ""
   push:
     branches: [main]
     paths: ["docs/breeds/cats.js", "docs/breeds/dogs.js", "tools/breed_photos.py", ".github/workflows/breeds.yml"]
@@ -20,6 +24,8 @@ jobs:
           python-version: "3.12"
       - name: Подобрать фото
         run: python tools/breed_photos.py
+        env:
+          REDO: ${{ inputs.redo }}
       - name: Сохранить
         run: |
           git config user.name "github-actions[bot]"

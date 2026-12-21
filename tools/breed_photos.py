@@ -11,6 +11,7 @@ def main():
         m = re.search(r"window\.BPHOTOS = (\{.*\});", open(out_path, encoding="utf-8").read(), re.S)
         if m: old = json.loads(m.group(1))
     titles = []
+    cats = set(re.findall(r'^\["([^"]+)"', open(os.path.join(ROOT, "docs", "breeds", "cats.js"), encoding="utf-8").read(), re.M))
     for f in ("cats.js", "dogs.js"):
         titles += re.findall(r'^\["([^"]+)"', open(os.path.join(ROOT, "docs", "breeds", f), encoding="utf-8").read(), re.M)
     out, miss = {}, []
@@ -30,10 +31,35 @@ def main():
         if ph: out[t] = ph
         else: miss.append(t)
         time.sleep(0.2)
+    # дубликаты и пропуски: ищем другое фото на Викискладе, в названии файла должно быть имя породы
+    redo = [t.strip() for t in os.environ.get("REDO", "").split(",") if t.strip()]
+    for t in redo: out.pop(t, None)
+    seen = {}
+    for t in titles:
+        if t in out: seen.setdefault(out[t]["p"], []).append(t)
+    dups = [ts[1:] for ts in seen.values() if len(ts) > 1]
+    for t in [x for d in dups for x in d] + [t for t in titles if t not in out]:
+        out.pop(t, None)
+        base = re.sub(r" \((dog|cat|dog breed)\)$| (dog|cat)$", "", t)
+        key = re.sub(r"[^a-z]", "", base.split()[0].lower())[:6]
+        kind = "cat" if t in cats else "dog"
+        used = {v["p"] for v in out.values()}
+        bad = old.get(t, {}).get("p")
+        for q in (f'"{base}" {kind}', base):
+            d = api("commons.wikimedia.org", action="query", list="search", srnamespace=6, srlimit=30, srsearch=q)
+            for r in d.get("query", {}).get("search", []):
+                fn = r["title"].split(":", 1)[1]
+                if not fn.lower().endswith((".jpg", ".jpeg", ".png")): continue
+                if key not in re.sub(r"[^a-z]", "", fn.lower()): continue
+                ph = commons(fn)
+                if ph and ph["p"] not in used and ph["p"] != bad:
+                    out[t] = ph; break
+            if t in out: break
+        print("замена:", t, "->", out.get(t, {}).get("p", "нет"))
     open(out_path, "w", encoding="utf-8").write(
         "// Фото пород — Викисклад, свободные лицензии. Собирается скриптом tools/breed_photos.py\n"
         "window.BPHOTOS = " + json.dumps(out, ensure_ascii=False, indent=0) + ";\n")
     print(f"фото: {len(out)} из {len(titles)}")
-    if miss: print("без фото:", ", ".join(miss))
+    print("без фото:", ", ".join(t for t in titles if t not in out))
 
 if __name__ == "__main__": main()
