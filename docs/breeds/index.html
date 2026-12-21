@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Породы кошек и собак</title>
+<style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#1f1b16;--mut:#7a7066;--acc:#d9642b;--line:#e8e1d7}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+h1{margin:0 0 10px;font-size:22px}
+h1 a{font-size:13px;font-weight:500;color:var(--mut);margin-left:8px;text-decoration:none}
+.tabs{display:flex;gap:8px;margin-bottom:10px}
+.tab{flex:1;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:16px;font-weight:600;cursor:pointer}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:var(--card)}
+.cnt{color:var(--mut);font-size:13px;margin-top:8px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding:16px;max-width:1200px;margin:0 auto}
+.c{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:#eee6da center/cover no-repeat;position:relative}
+.ph .no{position:absolute;inset:0;display:grid;place-items:center;font-size:54px;opacity:.5}
+.b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.n{font-size:18px;font-weight:700}
+.o{font-size:13px;color:var(--mut)}
+.f{font-size:14px;line-height:1.4}
+.pop{font-size:13px;background:#fff1e6;color:#a84716;border-radius:8px;padding:4px 8px;align-self:flex-start}
+.cr{font-size:10.5px;color:var(--mut);margin-top:auto;padding-top:4px;word-break:break-word}
+.cr a{color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:10px 16px 30px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🐾 Породы кошек и собак <a href="../">← GeoZoo</a></h1>
+  <div class="tabs"><button class="tab on" data-k="cats">🐱 Кошки</button><button class="tab" data-k="dogs">🐶 Собаки</button></div>
+  <input id="q" placeholder="Поиск: порода или страна…" autocomplete="off">
+  <div class="cnt" id="cnt"></div>
+</header>
+<main id="list"></main>
+<footer>Фото — Викисклад (Wikimedia Commons), свободные лицензии; автор и лицензия под каждым фото. Популярность — официальный рейтинг регистраций Американского кеннел-клуба (AKC) за 2024 год.</footer>
+<script src="cats.js"></script>
+<script src="dogs.js"></script>
+<script src="photos.js"></script>
+<script>
+const P = window.BPHOTOS || {};
+// рейтинг AKC 2024 (только топ-10, официальные данные)
+const AKC = {"French Bulldog":1,"Labrador Retriever":2,"Golden Retriever":3,"German Shepherd":4,"Poodle":5,"Dachshund":6,"Beagle":7,"Rottweiler":8,"Bulldog":9,"German Shorthaired Pointer":10};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let kind = "cats";
+const sorted = a => [...a].sort((x, y) => x[1].localeCompare(y[1], "ru"));
+const DATA = {cats: sorted(window.CATS), dogs: sorted(window.DOGS)};
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const items = DATA[kind].filter(r => !q || (r[1] + " " + r[2] + " " + r[0]).toLowerCase().includes(q));
+  document.getElementById("cnt").textContent = `Показано ${items.length} из ${DATA[kind].length}`;
+  document.getElementById("list").innerHTML = items.map(([t, n, o, f]) => {
+    const p = P[t];
+    const pop = AKC[t] ? `<div class="pop">🏆 №${AKC[t]} по популярности в США (AKC, 2024)</div>` : "";
+    return `<div class="c"><div class="ph" ${p ? `style="background-image:url('${esc(p.u)}')"` : ""}>${p ? "" : `<div class="no">${kind == "cats" ? "🐱" : "🐶"}</div>`}</div>
+      <div class="b"><div class="n">${esc(n)}</div><div class="o">📍 ${esc(o)}</div>${pop}<div class="f">💡 ${esc(f)}</div>
+      ${p ? `<div class="cr">Фото: ${esc(p.a)} · <a href="${esc(p.p)}" target="_blank" rel="noopener">${esc(p.l)}</a></div>` : ""}</div></div>`;
+  }).join("");
+}
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  kind = b.dataset.k; render(); scrollTo(0, 0);
+});
+document.getElementById("q").oninput = render;
+render();
+</script>
+</body>
+</html>
